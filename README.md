@@ -50,3 +50,7 @@ Below are links two models, trained to translate from Finnish to English from th
 
 RoPE:https://drive.google.com/file/d/1GQk5P-6fvrlqN288eTLZBAUC744fyobW/view?usp=sharing
 RPB:https://drive.google.com/file/d/1h4NCkyaMpkHcpVyZsZOnij-4XLhFUoEf/view?usp=sharing
+
+
+## Mixture-of-Experts
+The sparse Mixture-of-Experts layer (top-k routing, load-balancing loss) and the XSum comparison against BART-large live in [`moe/`](moe/).
